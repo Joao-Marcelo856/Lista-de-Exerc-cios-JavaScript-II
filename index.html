@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Lista de Exercícios: JavaScript II</title>
+</head>
+
+<body>
+
+    <h1>Lista de Exercícios: JavaScript II</h1>
+
+    <div class="exercicio">
+        <h2>1. Limpeza de Cadastro</h2>
+        <p>Crie uma função que receba um nome com espaços extras e retorne apenas o primeiro nome em letras minúsculas.
+        </p>
+
+        <label for="inputNome">Digite o nome:</label><br>
+        <input type="text" id="inputNome" placeholder="Ex:   Ana Maria  ">
+        <button onclick="limparCadastro()">Processar Nome</button>
+
+        <div class="resultado-box">
+            <strong>Resultado:</strong> <span id="resultadoNome">-</span>
+        </div>
+    </div>
+    <div class="exercicio">
+        <h2>2. Validação de E-mail</h2>
+        <p>Verifique se um email termina com "@gmail.com"</p>
+
+        <label for="inputEmail">Digite o seu E-mail</label><br>
+        <input type="email" id="inputEmail" placeholder="Ex: nome.sobrenome@gmail.com">
+        <button onclick="validarEmail()">Processar E-mail</button>
+        <div class="resultado-box">
+            <strong>Resultado:</strong>
+            <p id="mensagem"></p>
+        </div>
+    </div>
+    <div class="exercicio">
+        <h2>3. Mascarar Cartão</h2>
+        <p>exiba 16 digitos, mostrando apenas os 4 ultimo e substituindo os outros 12 por * </p>
+
+        <label for="inputSenha">Digite sua senha</label><br>
+        <input type="password" id="inputSenha" placeholder="Ex: 2047492870539058">
+        <button onclick="MascararCartão()">Processar Senha</button>
+        <div class="resultado-box">
+            <strong>Resultado:</strong> <span id="resultadoSenha"></span>
+        </div>
+    </div>
+    <div class="exercicio">
+        <h2>4. Localizar Usuario</h2>
+        <p>encontre a posição do primeiro : e encontre a posição do ultimo </p>
+
+        <label for="inputUsuario">Digite seu Usuario</label><br>
+        <input type="text" id="inputUsuario" placeholder="Ex: admin:felipe:gerente">
+        <button onclick="LocalizarUsuario()">Processar Usuario</button>
+        <div class="resultado-box">
+            <strong>Resultado:</strong> <span id="resultadoUsuario"></span>
+        </div>
+    </div>
+
+    <div class="exercicio">
+        <h2>5. Gerador de Slug</h2>
+        <p>transforme titulos em Slug </p>
+
+        <label for="inputText">Digite seu Slug</label><br>
+        <input type="text" id="inputText" placeholder="Ex: Como Aprender JS">
+        <button onclick="GeradorDeSlug()">Processar Slug</button>
+        <div class="resultado-box">
+            <strong>Resultado:</strong> <span id="resultadoSlug"></span>
+        </div>
+    </div>
+    <div class="exercicio">
+        <h2>6. Censura</h2>
+        <p>Substituira palavras "erro" por "sucesso" </p>
+
+        <label for="inputText">Digite uma frase</label><br>
+        <input type="text" id="inputText" placeholder="Ex: erro">
+        <button onclick="Censura()">Processar Censura</button>
+        <div class="resultado-box">
+            <strong>Resultado:</strong> <span id="resultadoCensura"></span>
+        </div>
+    </div>
+    <div class="exercicio">
+        <h2>7. Extração De Dominio</h2>
+        <p> Extrair dominio </p>
+
+        <label for="inputUrl">Digite aqui!</label><br>
+        <input type="url" id="inputUrl" placeholder="Ex: https://google.com">
+        <button onclick="ExtraçãoDeDominio()">Processar Url</button>
+        <div class="resultado-box">
+            <strong>Resultado:</strong> <span id="resultadoUrl"></span>
+        </div>
+    </div>
+
+    <div class="exercicio">
+        <h2>8. Contagem de Caracteres</h2>
+        <p> SMS </p>
+
+        <label for="inputSMS">Digite aqui!</label><br>
+        <input type="search" id="inputSMS" placeholder="Ex:">
+        <button onclick="verificarSmsNoSite()">Processar SMS</button>
+        <div class="resultado-box">
+            <strong>Resultado:</strong> <span id="resultadoSMS"></span>
+        </div>
+    </div>
+    <div class="exercicio">
+        <h2>9. Formatar CPF</h2>
+        <p> Formatara um CPF </p>
+
+        <label for="inputCPF">Digite seu CPF</label><br>
+        <input type="text" id="inputCPF" placeholder="Ex: 12345678901">
+        <button onclick="FormatarCPF()">Processar CPF</button>
+        <div class="resultado-box">
+            <strong>Resultado:</strong> <span id="resultadoCPF"></span>
+        </div>
+    </div>
+    <div class="exercicio">
+        <h2>10. Repetição de Alerta</h2>
+        <p> Repetição De Alerta </p>
+
+        <label for="inputText">Digite aqui!</label><br>
+        <input type="text" id="inputText" placeholder="Ex: ">
+        <button onclick="Repetir()">Processar Repetição</button>
+        <div class="resultado-box">
+            <strong>Resultado:</strong> <span id="resultadoRepetição"></span>
+        </div>
+    </div>
+    <div class="exercicio">
+        <h2>11. Sorteio de Aluno</h2>
+        <p>Sorteia um número entre 1 e 30.</p>
+        <button onclick="sortearAluno()">Sortear</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res11"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>12. Arredondamento de Nota</h2>
+        <input type="number" id="notaInput" step="0.1" placeholder="Ex: 4.1">
+        <button onclick="arredondarNota()">Arredondar</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res12"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>13. Simulador de Dados</h2>
+        <button onclick="jogarDado()">Lançar Dado (6 lados)</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res13"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>14. Preço Psicológico</h2>
+        <input type="number" id="precoInput" step="0.01" placeholder="Ex: 19.99">
+        <button onclick="truncarPreco()">Ver Inteiro</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res14"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>15. Cálculo de Raiz</h2>
+        <input type="number" id="raizInput" placeholder="Digite um número">
+        <button onclick="calcularRaiz()">Calcular Raiz</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res15"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>16. Hipotenusa</h2>
+        <p>Catetos: 3 e 4</p>
+        <button onclick="calcularHipotenusa()">Calcular</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res16"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>17. Menor Valor</h2>
+        <p>Preços: [50, 20, 100, 80]</p>
+        <button onclick="acharMenor()">Encontrar mais barato</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res17"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>18. Potência de Servidor</h2>
+        <p>2 elevado a 10</p>
+        <button onclick="calcularPotencia()">Calcular</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res18"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>19. Conversor Temperatura</h2>
+        <input type="number" id="celsiusInput" placeholder="Celsius">
+        <button onclick="converterTemp()">Converter para F°</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res19"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>20. Verificador de Sinal</h2>
+        <input type="number" id="sinalInput" placeholder="Digite um número">
+        <button onclick="verificarSinal()">Verificar</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res20"></span></div>
+    </div>
+
+
+    <div class="exercicio">
+        <h2>21. Relógio Simples</h2>
+        <button onclick="mostrarHora()">Ver Hora Atual</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res21"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>22. Contagem para Ano Novo</h2>
+        <button onclick="contarAnoNovo()">Quantos dias faltam?</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res22"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>23. Dia da Semana</h2>
+        <input type="date" id="dataInput">
+        <button onclick="verDiaSemana()">Qual dia é?</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res23"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>24. Vencimento de Boleto</h2>
+        <input type="date" id="compraInput">
+        <button onclick="calcularVencimento()">Vencimento (3 dias)</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res24"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>25. Validador de Maioridade</h2>
+        <input type="date" id="nascInput">
+        <button onclick="validarMaioridade()">É maior de idade?</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res25"></span></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>26. Timestamp de Log</h2>
+        <button onclick="gerarLog()">Gerar Código Log</button>
+        <div class="resultado-box"><strong>Resultado:</strong> <span id="res26"></span></div>
+    </div>
+
+
+    <div class="exercicio">
+        <h2>27. Refatoração: Clean Code</h2>
+        <p>Calcula a diferença entre dois números com nomes de variáveis claros.</p>
+        <input type="number" id="valorA" placeholder="Valor A">
+        <input type="number" id="valorB" placeholder="Valor B">
+        <button onclick="executarSubtracao()">Calcular Diferença</button>
+        <div class="resultado-box">
+            <strong>Resultado:</strong> <span id="res27"></span>
+        </div>
+    </div>
+
+
+    <div class="exercicio">
+        <h2>28. Motor de Busca de Clientes</h2>
+        <p>Busca na lista: Ana, Beto, Carlos, Daniela.</p>
+        <input type="text" id="inputBusca" placeholder="Digite o nome...">
+        <button onclick="filtrarNomes()">Buscar</button>
+        <div class="resultado-box">
+            <strong>Encontrados:</strong> <span id="res28"></span>
+        </div>
+    </div>
+
+
+    <div class="exercicio">
+        <h2>29. Simulador de Financiamento</h2>
+        <p>Gera ID, limpa nome e calcula parcelas.</p>
+        <input type="text" id="nomeCliente" placeholder="Nome do Cliente">
+        <input type="number" id="valorTotal" placeholder="Valor Total">
+        <input type="number" id="qtdParcelas" placeholder="Parcelas">
+        <button onclick="gerarSimulacao()">Simular</button>
+        <div class="resultado-box">
+            <strong>Resumo:</strong> <span id="res29"></span>
+        </div>
+    </div>
+
+
+    <div class="exercicio">
+        <h2>30. Formatador de Moeda Internacional</h2>
+        <p>Transforma número em Real (R$).</p>
+        <input type="number" id="valorMoeda" step="0.01" placeholder="Ex: 1500.5">
+        <button onclick="formatarParaReal()">Formatar</button>
+        <div class="resultado-box">
+            <strong>Moeda:</strong> <span id="res30"></span>
+        </div>
+    </div>
+
+
+    <script src="script/script.js"></script>
+
+</body>
+
+</html>
